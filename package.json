@@ -6,7 +6,11 @@
   "scripts": {
     "start": "node src/index.js",
     "dev": "nodemon src/index.js",
-    "migrate": "node src/db/migrate.js"
+    "migrate": "node src/db/migrate.js",
+    "install-client": "cd client && npm install",
+    "build-client": "cd client && npm run build",
+    "build": "npm run install-client && npm run build-client",
+    "deploy": "npm run build && npm start"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.71.2",
